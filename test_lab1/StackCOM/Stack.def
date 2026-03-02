@@ -1,0 +1,4 @@
+LIBRARY "Stack"
+EXPORTS
+    DllGetClassObject
+    DllCanUnloadNow

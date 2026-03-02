@@ -1,0 +1,8 @@
+Windows Registry Editor Version 5.00
+
+[HKEY_CLASSES_ROOT\CLSID\{781C01C4-47A6-4FBC-B0CC-CD28DB55176B}]
+@="Stack COM Object"
+
+[HKEY_CLASSES_ROOT\CLSID\{781C01C4-47A6-4FBC-B0CC-CD28DB55176B}\InprocServer32]
+@="StackCOM.dll"
+"ThreadingModel"="Both"
